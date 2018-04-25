@@ -7,7 +7,7 @@ To implement this, we will need the following:
 
 ### For the shell:
 
-```<return type> loadFile(</path/file.txt>);```
+```<return type> loadFile(<~path/file.txt>);```
 
 Loads texts file from path into program.
 
@@ -48,4 +48,11 @@ Builds the tries. Has a thing to store failed attempts and successes. Returns ma
 ```<return type> findMatch();```
 
 
-Calls `preprocess()`. Calls `showMatch()` to show first match. Iterates through matches with user input via `displayNext()` and `displayPrevious()`. 
+Calls `preprocess()`. Calls `showMatch()` to show first match. Iterates through matches with user input via `displayNext()` and `displayPrevious()`.
+
+### For output:
+
+```void output(<object type> output, FILE out1);```
+
+Outputs to either stdout or into another file (as required by project specifications).
+
