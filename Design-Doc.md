@@ -1,0 +1,46 @@
+Design for Full Text
+Loosely following this guide to make this doc: https://people.eecs.berkeley.edu/~kubitron/courses/cs162-F06/design.html
+
+We will be implementing the full text search feature using a prefix trie by implementing the Aho-Corasick algorithm. (detailed https://www.geeksforgeeks.org/aho-corasick-algorithm-pattern-searching/)
+
+To implement this, we will need the following:
+
+### For the shell:
+```<return type> displayNext();```
+
+
+Displays the next match. Includes wraparound (after match 10/10, go back to 1/10).
+
+
+```<return type> displayPrevious();```
+
+
+Displays the previous match. Includes wraparound (after match 1/10, go to 10/10).
+
+
+```<return type> showMatch(...);```
+
+
+Displays the current match.
+
+
+```void userInput(...);```
+
+
+**[please expand methods for user input]**
+
+
+
+### For the search:
+
+```<return type> preprocess();```
+
+
+
+Builds the tries. Has a thing to store failed attempts and successes. Returns matches.
+
+
+```<return type> findMatch();```
+
+
+Calls `preprocess()`. Calls `showMatch()` to show first match. Iterates through matches with user input via `displayNext()` and `displayPrevious()`. 
