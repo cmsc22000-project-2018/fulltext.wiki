@@ -38,13 +38,7 @@ Displays the current match and x lines before and y lines after the matched word
 	Takes in user input key strings. Helps user navigate between displayNext() and displayPrevious(). For example, “n” / “N” for next and “p” / “P” for previous.
 
 
-[```void userInput(...);```]
 
-
-**[please expand methods for user input]**
-
-
-Displays the 
 ### For the search:
 
 ```<return type> preprocess();```
