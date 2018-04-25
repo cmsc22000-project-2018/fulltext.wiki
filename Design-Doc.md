@@ -23,10 +23,10 @@ Displays the next match. Includes wrap-around (after match 10/10, go back to 1/1
 Displays the previous match. Includes wrap-around (after match 1/10, go to 10/10).
 
 
-```<return type> showMatch(...);```
+```<return type> showMatch(int lines_before, int lines_after);```
 
 
-Displays the current match.
+Displays the current match and x lines before and y lines after the matched word.
 
 
 ```void userInput(...);```
@@ -35,7 +35,7 @@ Displays the current match.
 **[please expand methods for user input]**
 
 
-
+Displays the 
 ### For the search:
 
 ```<return type> preprocess();```
