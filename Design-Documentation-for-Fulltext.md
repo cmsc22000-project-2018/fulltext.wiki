@@ -1,10 +1,21 @@
-Design for Full Text
-Loosely following this guide to make this doc: https://people.eecs.berkeley.edu/~kubitron/courses/cs162-F06/design.html
+# Design Documentation for Full Text
 
-We will be implementing the full-text search feature using a prefix trie by implementing the Aho-Corasick algorithm. (detailed https://www.geeksforgeeks.org/aho-corasick-algorithm-pattern-searching/) The search pattern would be implemented with regular expression. (reference https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference )
+## Program Description
 
+**Goal:** Implement a full-text search tool for text files with interactive user navigation of the file.
 
-To implement this, we will need the following:
+**Operation Modes:**
+
+1. Interactive Mode: [functionality of interactive mode]
+
+2. Batch Mode: [functionality of batch mode]
+
+We will be implementing the full-text search feature using a prefix trie by implementing the Aho-Corasick algorithm. The search pattern will be implemented with regular expression (regex). 
+
+* For an in-depth explanation of Aho-Corasick, visit https://www.geeksforgeeks.org/aho-corasick-algorithm-pattern-searching/.
+* For more information on regex, visit https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference. 
+
+## Implementation
 
 ### For the shell:
 
@@ -58,4 +69,3 @@ Calls `preprocess()`. Calls `showMatch()` to show first match. Iterates through 
 ```void output(<object type> output, FILE out1);```
 
 Outputs to either stdout or into another file (as required by project specifications).
-
