@@ -1,0 +1,73 @@
+## Program Description
+
+**Goal:** Implement a full-text search tool for text files with interactive user navigation of the file.
+
+**Operation Modes:**
+
+1. Interactive Mode: User must be able to open a text file, specify word(s) to be searched, and interactively navigate the file by skipping from matched word to next/previous matched word.
+
+2. Batch Mode: Program must take a text file plus word(s) to be searched via command line arguments and produce the amount of occurences of the provided word(s) to either standard output or to a new file. It must also find all lines containing the specified word(s) and return those lines plus a configurable amount of lines before or after the found lines with the specified word(s).
+
+We will be implementing the full-text search feature using a prefix trie by implementing the Aho-Corasick algorithm. The search pattern will be implemented with regular expression (regex). 
+
+* For an in-depth explanation of Aho-Corasick, visit https://www.geeksforgeeks.org/aho-corasick-algorithm-pattern-searching/.
+* For more information on regex, visit https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference. 
+
+## Implementation
+
+### Classes
+
+1. Match
+2. File
+2. Trie
+3. IO
+4. Search
+
+### Match
+
+**Purpose:** A class for operations related to matches.
+**struct:**
+1. char* word
+2. int line
+3. Match* next
+4. Match* prev
+
+**Operations for match**
+* new_match()
+* init_match()
+* free_match()
+* get_word()
+* get_line()
+
+**linked list operations on match**
+* next_match()
+* prev_match()
+* insert_at()
+* append()
+* remove_at()
+* get_at_index()
+* get_index()
+
+Notes:
+* Last match should point to first match as next match to include wrap-around functionality (and first match should point to last match as previous match).
+* 
+
+### File
+
+**Purpose:** A class for operations related to the text file.
+* Database for the lines
+* Read file
+* Process the text file into seperate lines
+
+### Trie
+* Class for the trie data structure and trie related operations. Implemented from Trie team.
+* Trie struct
+* Trie operations
+
+### IO
+
+* Class for interactive user input and output to stdout or another file.
+
+### Search
+
+* Core class for full-text program. 
