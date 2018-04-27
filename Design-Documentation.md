@@ -1,5 +1,3 @@
-# Design Documentation for Full Text
-
 ## Program Description
 
 **Goal:** Implement a full-text search tool for text files with interactive user navigation of the file.
