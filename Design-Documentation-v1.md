@@ -27,20 +27,20 @@ We will be implementing the full-text search feature using a prefix trie by impl
 
 **Purpose:** A class for operations related to matches.
 
-Match struct:
+**match struct:**
 1. char* word
 2. int line
-3. Match* next
-4. Match* prev
+3. match* next
+4. match* prev
 
-**Operations for match**
+**Operations for match:**
 * new_match()
 * init_match()
 * free_match()
 * get_word()
 * get_line()
 
-**linked list operations on match**
+**Linked list operations on match:**
 * next_match()
 * prev_match()
 * insert_at()
@@ -51,7 +51,6 @@ Match struct:
 
 Notes:
 * Last match should point to first match as next match to include wrap-around functionality (and first match should point to last match as previous match).
-* 
 
 ### File
 
