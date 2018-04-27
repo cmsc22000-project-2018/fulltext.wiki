@@ -26,6 +26,7 @@ We will be implementing the full-text search feature using a prefix trie by impl
 ### Match
 
 **Purpose:** A class for operations related to matches.
+
 **struct:**
 1. char* word
 2. int line
