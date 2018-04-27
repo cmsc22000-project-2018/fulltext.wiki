@@ -27,7 +27,7 @@ We will be implementing the full-text search feature using a prefix trie by impl
 
 **Purpose:** A class for operations related to matches.
 
-**struct:**
+Match struct:
 1. char* word
 2. int line
 3. Match* next
@@ -61,14 +61,14 @@ Notes:
 * Process the text file into seperate lines
 
 ### Trie
-* Class for the trie data structure and trie related operations. Implemented from Trie team.
+**Purpose:** A class for the trie data structure and trie related operations. Implemented from Trie team.
 * Trie struct
 * Trie operations
 
 ### IO
 
-* Class for interactive user input and output to stdout or another file.
+**Purpose:** A class for interactive user input and output to stdout or another file.
 
 ### Search
 
-* Core class for full-text program. 
+**Purpose:** The core class for full-text program. 
