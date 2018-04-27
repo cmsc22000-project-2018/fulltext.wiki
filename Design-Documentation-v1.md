@@ -23,7 +23,7 @@ We will be implementing the full-text search feature using a prefix trie by impl
 3. IO
 4. Search
 
-### Match
+## Match
 
 **Purpose:** A class for operations related to matches.
 
@@ -52,22 +52,22 @@ We will be implementing the full-text search feature using a prefix trie by impl
 Notes:
 * Last match should point to first match as next match to include wrap-around functionality (and first match should point to last match as previous match).
 
-### File
+## File
 
 **Purpose:** A class for operations related to the text file.
 * Database for the lines
 * Read file
 * Process the text file into seperate lines
 
-### Trie
+## Trie
 **Purpose:** A class for the trie data structure and trie related operations. Implemented from Trie team.
 * Trie struct
 * Trie operations
 
-### IO
+## IO
 
 **Purpose:** A class for interactive user input and output to stdout or another file.
 
-### Search
+## Search
 
 **Purpose:** The core class for full-text program. 
