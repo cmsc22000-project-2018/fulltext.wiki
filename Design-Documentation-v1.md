@@ -73,6 +73,7 @@ Notes:
 1. char current // The first node_t will be ‘/0.’
 2. trie_t *children[ALPHABET_SIZE]
 3. int EOW; // if EOW is 1, reached end of a word
+
 ALPHABET_SIZE= 256;
 
 **Purpose:** A class for the trie data structure and trie related operations. Implemented from Trie team.
