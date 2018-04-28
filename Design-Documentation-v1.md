@@ -60,7 +60,7 @@ Notes:
 
 **Operations for file:**
 * open_file()
-* parse_file()
+* file* parse_file()
 
 **Purpose:** A class for operations related to the text file.
 * Database for the lines
