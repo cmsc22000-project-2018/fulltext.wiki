@@ -34,20 +34,20 @@ We will be implementing the full-text search feature using a prefix trie by impl
 4. match* prev
 
 **Operations for match:**
-* new_match()
-* init_match()
-* free_match()
-* get_word()
-* get_line()
+* match* new_match(char* word, int line)
+* void init_match(match* match, char* word, int line)
+* void free_match(match* match)
+* char* get_word(match* match)
+* int get_line(match* match)
 
 **Linked list operations on match:**
-* next_match()
-* prev_match()
-* insert_at()
-* append()
-* remove_at()
-* get_at_index()
-* get_index()
+* match* next_match(match* match)
+* match* prev_match(match* match)
+* void insert_at(match* match, match* new, int index)
+* void append(match* match, match* new)
+* void remove_at(match* match, int index)
+* match* get_at_index(match* match, int index)
+* int get_index(match* match)
 
 Notes:
 * Last match should point to first match as next match to include wrap-around functionality (and first match should point to last match as previous match).
