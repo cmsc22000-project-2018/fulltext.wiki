@@ -59,7 +59,7 @@ Notes:
 2. char *content
 
 **Operations for file:**
-* open_file()
+* void open_file()
 * file* parse_file()
 
 **Purpose:** A class for operations related to the text file.
@@ -86,7 +86,7 @@ ALPHABET_SIZE= 256;
 1. char **command // array of strings
 
 **Operations for input:**
-* parse_input()
+* void parse_input(char** commands)
 
 **Purpose:** A class for interactive user input and output to stdout or another file.
 
