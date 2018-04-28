@@ -54,6 +54,14 @@ Notes:
 
 ## File
 
+**file struct:**
+1. char *name
+2. char *content
+
+**Operations for file:**
+* open_file()
+* parse_file()
+
 **Purpose:** A class for operations related to the text file.
 * Database for the lines
 * Read file
@@ -64,9 +72,17 @@ Notes:
 * Trie struct
 * Trie operations
 
-## IO
+## Input
+
+**input struct:**
+1. char **command // array of strings
+
+**Operations for input:**
+* parse_input()
 
 **Purpose:** A class for interactive user input and output to stdout or another file.
+
+## Output
 
 ## Search
 
