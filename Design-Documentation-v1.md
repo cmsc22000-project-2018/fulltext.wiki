@@ -88,6 +88,16 @@ ALPHABET_SIZE= 256;
 **Operations for input:**
 * void parse_input(char** commands)
 
+**sample commands:**
+* list of options
+1. -b // batch mode
+2. -i // interactive mode (ie. fulltext -b [list of search words])
+3. -l (number of lines) // specifies the number of lines before & after the searched word
+* commands
+1. fulltext // starts the program
+2. n // jumps to next matched word in interactive mode
+3. p // jumps to previous matched word in interactive mode
+
 **Purpose:** A class for interactive user input and output to stdout or another file.
 
 ## Output
