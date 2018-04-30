@@ -80,7 +80,7 @@ ALPHABET_SIZE= 256;
 * Trie struct
 * Trie operations
 
-## Input
+## Input/Output
 
 **input struct:**
 1. char **command // array of strings
@@ -99,8 +99,6 @@ ALPHABET_SIZE= 256;
 3. p // jumps to previous matched word in interactive mode
 
 **Purpose:** A class for interactive user input and output to stdout or another file.
-
-## Output
 
 ## Search
 
