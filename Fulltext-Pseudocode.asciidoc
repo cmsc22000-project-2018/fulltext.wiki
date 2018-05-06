@@ -1,0 +1,126 @@
+.**PURPOSE**
+This is the pseudocode for the fulltext program, documenting how different classes interact and overall flow of functions for the program. 
+
+Please keep this page updated for documentation purposes.
+
+._Explanation of format_
+- The pseudocode is meant to be read as a written out version of actual code.
+- The symbol (-) represents different options.
+- The symbol ([]) represents a specific function to accomplish the given task.
+   - Within ([]), text in all caps represent class name.
+   - If no class is yet designated for the functions, NC will be used for No 
+     Class.
+   - The function names could be different if this file is not updated 
+     periodically.
+   - If no function was present in the design documentation at the time of 
+     creating this file, the author's discretion was used to name the function.
+
+.Version: 0.1
+Last Modified: May 2, 2018 by Liam Kim
+
+***
+
+**GENERAL**  
+(The program always starts here.)
+
+----
+BEGIN PROGRAM 
+- no file designation: (./fulltext)
+- with file designation (./fulltext sample.txt)
+   [FILE: open_file()]
+
+LOOP
+   if (no file designation)
+      ask to enter file directory
+         [FILE: open_file()]
+
+   process file
+      parse file and return a tie struct of words
+         [IO: parse_input(file)]
+         [TRIE: functions to be specified]
+
+   get list of word(s)
+      [NC: get_words()]
+         save these words to an array of words
+
+   get mode
+      [NC: get_mode()]
+         specify which mode to run the program with
+   run (specified) mode
+
+   set file = no designation (to allow for selecting new files)
+TERMINATE LOOP
+
+TERMINATE PROGRAM
+----
+
+**INTERACTIVE MODE**
+
+----
+BEGIN MODE
+
+display text file
+   displays a pre-processed version of the given text file
+      [NC: display_file_i()]
+
+display available commands
+   displays a set of rudimentary commands
+   man command for further documentation
+      [NC: display_commands()]
+
+accept commands
+   [MATCH: new_match()]
+   [MATCH: init_match()]
+
+   if (pressed n)
+      [MATCH: next_match()]
+      [MATCH: get_word()]
+   
+   if (pressed p)
+      [MATCH: prev_match()]
+      [MATCH: get_word()]
+
+   if (pressed f)
+      [MATCH: get_at_index(first)]
+      [MATCH: get_word()]
+
+   if (pressed l)
+      [MATCH: get_at_index(last)]
+      [MATCH: get_last()]
+
+   if (pressed q)
+      TERMINATE MODE
+----
+
+**BATCH MODE**
+
+----
+BEGIN MODE
+
+accept number of lines before/after
+   [NC: no_lines()]
+
+accept output method
+- std output
+- .txt file format
+   [NC: output_method()]
+
+process batch_file
+   with the given number of lines, produce a corresponding, searched txt
+   may require further calls to trie and original txt file
+   save as a certain txt (data type TBD)
+
+display number of occurrences to stdout
+   [NC: display_occurrences()]
+
+if (output = stdout)
+   [NC: display_batch_stdout()]
+
+else
+   ask for output directory
+      [NC: accept_output_dir()]
+   produce file
+      [NC: produce_batch_output()]
+
+TERMINATE MODE
+----
